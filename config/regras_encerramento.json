@@ -1,0 +1,199 @@
+{
+  "escritorio_nome": "MASCARENHAS BARBOSA ADVOGADOS",
+  "financeiro": {
+    "tipos_pagamento_condenacao": [
+      "PAGAMENTO DE CONDENACAO",
+      "PAGAMENTO DE CONDENAÇÃO"
+    ],
+    "tipos_transferencia_perda": [
+      "TRANSFERENCIA PERDA",
+      "TRANSFERÊNCIA PERDA"
+    ],
+    "formas_bloqueio_conta": [
+      "BLOQUEIO EM CONTA"
+    ],
+    "ignorar_estornados": true
+  },
+  "workflow": {
+    "status_concluido": [
+      "CONCLUIDO",
+      "CONCLUÍDO"
+    ],
+    "obf_provisoria_palavras_chave": [
+      "SUSPENSAO",
+      "SUSPENSÃO",
+      "RECALCULO",
+      "RECÁLCULO",
+      "BLOQUEIO"
+    ],
+    "obf_definitiva": {
+      "revogacao": [
+        "REVOGAR",
+        "REVOGACAO",
+        "REVOGAÇÃO"
+      ],
+      "implantacao": [
+        "IMPLANTAR",
+        "IMPLANTACAO",
+        "IMPLANTAÇÃO"
+      ],
+      "liquidacao": [
+        "LIQUIDACAO",
+        "LIQUIDAÇÃO",
+        "LIQUIDAR"
+      ],
+      "cancelamento_cartao": [
+        "CANCELAMENTO DE CARTAO",
+        "CANCELAMENTO DE CARTÃO",
+        "CANCELAMENTO DO CARTAO",
+        "CANCELAMENTO DO CARTÃO",
+        "CANCELAR CARTAO",
+        "CANCELAR CARTÃO",
+        "CANCELAMENTO DE PLASTICO",
+        "CANCELAMENTO DE PLÁSTICO",
+        "CANCELAMENTO DO PLASTICO",
+        "CANCELAMENTO DO PLÁSTICO",
+        "CANCELAR PLASTICO",
+        "CANCELAR PLÁSTICO"
+      ]
+    },
+    "obf_definitiva_com_pagamento": [
+      "liquidacao",
+      "implantacao",
+      "cancelamento_cartao"
+    ],
+    "obf_identificadores_gerais": [
+      "OBF",
+      "OBRIGACAO DE FAZER",
+      "OBRIGAÇÃO DE FAZER",
+      "LIMINAR"
+    ]
+  },
+  "mensagens_temas": {
+    "apenas_ciencia_palavras": [
+      "COMPRA",
+      "COMPRAS",
+      "SAQUE",
+      "SAQUES",
+      "PAGAMENTO ESPONTANEO",
+      "PAGAMENTO ESPONTÂNEO"
+    ],
+    "aba_financeira": {
+      "assuntos": [
+        "REGULARIZACAO DA ABA FINANCEIRA",
+        "ESCLARECIMENTOS SOBRE DEPOSITO JUDICIAL",
+        "ANALISE DE ENCERRAMENTO"
+      ],
+      "termos_resolvido": [
+        "ABA REGULARIZADA",
+        "CREDITO INSERIDO",
+        "SEM PENDENCIAS",
+        "PODE SOLICITAR ENCERRAMENTO",
+        "REGULARIZACAO EFETUADA",
+        "REGULARIZADO"
+      ]
+    },
+    "bloqueio_efetivado": {
+      "assuntos": [
+        "RETORNO TRANSFERENCIA",
+        "TRANSFERENCIA",
+        "RETORNO BLOQUEIO",
+        "REVER BLOQUEIO",
+        "BLOQUEIO",
+        "DESBLOQUEIO"
+      ],
+      "ignorar_assuntos": [
+        "CARTAO",
+        "OBF",
+        "RISCO DE BLOQUEIO"
+      ],
+      "termos_resolvido": [
+        "DESBLOQUEIO CUMPRIDO INTEGRALMENTE",
+        "VALOR DESBLOQUEADO",
+        "DESBLOQUEIO INTEGRAL",
+        "ABA REGULARIZADA"
+      ]
+    },
+    "risco_bloqueio_pagamento": {
+      "assuntos": [
+        "PEDIDO DE ESCLARECIMENTOS - APROVACAO DE PAGAMENTO",
+        "EXECUCAO - RISCO DE BLOQUEIO",
+        "FONEMA APOS PAGAMENTO - SEM EXITO",
+        "PEDIDO DE PAGAMENTO",
+        "APROVACAO DE HONORARIOS PERICIAIS"
+      ],
+      "termos_resolvido": [
+        "PAGAMENTO APROVADO",
+        "APROVACAO CONFIRMADA",
+        "LIBERADO PARA PAGAMENTO",
+        "PAGAMENTO FINALIZADO"
+      ]
+    },
+    "gestao_apolice": {
+      "assuntos": [
+        "SEGURO APOLICE",
+        "SEGURO GARANTIA",
+        "APTO ENCERRAMENTO",
+        "SOLICITACAO DE ENDOSSO"
+      ],
+      "termos_baixada": [
+        "APTO ENCERRAMENTO",
+        "PROVIDENCIA INTERNA REALIZADA",
+        "APOLICE BAIXADA",
+        "BAIXA REALIZADA",
+        "BAIXA CONFIRMADA"
+      ],
+      "termos_apta_baixa": [
+        "APTA PARA BAIXA",
+        "SOLICITAMOS A BAIXA",
+        "SOLICITO A BAIXA",
+        "PODE BAIXAR"
+      ]
+    },
+    "falha_financeira": {
+      "assuntos": [
+        "FALHA DE PROCEDIMENTO",
+        "FALHA ECONOMICA",
+        "REVER FALHA FINANCEIRA",
+        "REVER FALHA PROCEDIMENTO",
+        "REVER FALHA",
+        "RESSARCIMENTO - FALHA ECONOMICA"
+      ],
+      "termos_afastada_ou_mantida": [
+        "FALHA AFASTADA",
+        "FALHA RETIRADA",
+        "FALHA CANCELADA",
+        "FALHA MANTIDA",
+        "MANTEMOS A FALHA",
+        "INDEFERIDO"
+      ]
+    }
+  },
+  "andamentos": {
+    "fases_sentenca": [
+      "SENTENCA",
+      "SENTENÇA"
+    ],
+    "fases_acordao": [
+      "ACORDAO",
+      "ACÓRDÃO"
+    ],
+    "fases_improcedencia_ou_extincao": [
+      "IMPROCEDENTE",
+      "EXTINTO",
+      "EXTINCAO",
+      "EXTINÇÃO",
+      "SEM RESOLUCAO",
+      "SEM RESOLUÇÃO"
+    ],
+    "fases_procedencia": [
+      "PROCEDENTE",
+      "PARCIAL PROCEDENTE"
+    ]
+  },
+  "documentos_causa": {
+    "obrigatorios_encerramento": [
+      "ANDAMENTO DO PROCESSO - PRINT"
+    ]
+  }
+}
