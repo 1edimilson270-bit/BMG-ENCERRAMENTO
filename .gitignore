@@ -1,5 +1,11 @@
 .session_profile/
 output/
+data/
+*.db
+*.db-wal
+*.db-shm
+*.xlsx
+BMG_Radar_Painel_Portatil.html
 __pycache__/
 *.pyc
 .venv/
